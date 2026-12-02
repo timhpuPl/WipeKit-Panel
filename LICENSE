@@ -1,24 +1,69 @@
+WIPEKIT END USER LICENCE AGREEMENT
+
 Copyright (c) 2026 timhpu. All rights reserved.
 
-WipeKit PROPRIETARY LICENSE
+Wipekit is proprietary software owned by timhpu ("the author"). It is licensed to you, not sold. By installing, copying, or running Wipekit, you agree to the terms of this Licence. If you do not agree, do not install or use it, and delete any copy you hold.
 
-This software and associated files (the "Software") are the exclusive property
-of timhpu. The Software is provided free of charge for personal and commercial
-use subject to the following conditions:
+Each release of Wipekit comes with its own copy of this Licence, and that copy applies to that release. The author may change the terms for any later release. The services at wipekit.net that Wipekit uses, such as account sign-in, marketplace licences, and panel registration, may change or end at any time. If you do not accept a change, you may keep using the release you have under the Licence that came with it.
 
-1. PERMITTED USE
-   You may download, install, and run the Software on your own server(s).
-   You may use the Software to manage Rust dedicated servers.
+1. WHAT YOU MAY DO
 
-2. RESTRICTIONS
-   You may NOT copy, modify, merge, adapt, or create derivative works of the Software.
-   You may NOT reverse engineer, decompile, or disassemble the Software.
-   You may NOT redistribute, sublicense, or resell the Software or any part of it.
-   You may NOT remove or alter any copyright notices or this license.
+You may install and run Wipekit on any machine you own or control, for any number of Rust servers that you own or operate, including servers you run commercially or that accept donations or sell in-game items.
 
-3. DISCLAIMER
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
-   USE OF THE SOFTWARE.
+You may let your admins, moderators, and players use the panel and the servers it runs. Giving them access through a browser is not distributing Wipekit.
+
+You may make copies for backup purposes, and you may modify configuration files.
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+
+a) distribute, publish, sell, rent, lease, sublicense, or otherwise make Wipekit available to anyone else, whether modified or unmodified, and whether free of charge or for payment;
+
+b) present Wipekit, or any part of it, as your own work, or remove or alter its name, branding, copyright notices, or version information;
+
+c) offer Wipekit to third parties as a hosted or managed service, whether as the product itself or as part of a larger offering, such as a game server hosting plan, including installing it for customers, preinstalling it on servers you rent out, or offering a one-click install of it, unless the author has agreed to it in writing;
+
+d) circumvent, disable, or interfere with the licence checks that link a panel to an account at wipekit.net, or share licence tokens between accounts;
+
+e) use the Wipekit name to advertise a product or service, other than to say that a server you run uses Wipekit.
+
+Clause (a) applies to the release archive exactly as it is distributed. Simply renaming the downloaded package does not change the fact that distributing it is redistribution.
+
+3. REVERSE ENGINEERING
+
+You may not decompile, disassemble, or otherwise attempt to derive the source code of Wipekit, except to the extent that applicable law does not allow this restriction.
+
+Under Article 6 of Directive 2009/24/EC and Article 75 of the Polish Copyright Act, certain acts of decompilation for the purpose of interoperability, as well as observing or testing the software to determine the ideas and principles behind it, cannot be prohibited by contract. Nothing in this Licence limits those rights. However, you may not use information obtained in that way to create, publish, or distribute a product that competes with Wipekit.
+
+4. YOUR DATA AND YOUR SERVER
+
+Wipekit runs on your machine. It connects to Steam for sign-in, player profiles and bans, and game server downloads; GitHub for Oxide, Carbon, and the RustEdit extension; Discord if you choose to configure it; addresses you enter yourself, such as a custom map link; and wipekit.net for sign-in with a wipekit.net account, marketplace licences, panel registration, and a regular check-in that carries only the panel's licence token. Wipekit does not collect analytics or send telemetry.
+
+You are responsible for your server, its configuration, its data, and its players. Wipekit can start, stop, update, and wipe a game server. A wipe permanently destroys server data. Keep regular backups.
+
+5. NO WARRANTY
+
+Wipekit is provided "as is", without warranty of any kind, express or implied, including, without limitation, the implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+Early access releases are unfinished by nature and may change in ways that are not backward compatible.
+
+6. LIMITATION OF LIABILITY
+
+To the fullest extent permitted by law, the author is not liable for any claim, damage, or other liability, whether in contract, tort, or otherwise, arising out of or in connection with Wipekit or its use, including loss of game server data, loss of players, downtime, or lost revenue.
+
+Nothing in this Licence limits liability for death or personal injury caused by negligence, fraud, or any other liability that cannot legally be excluded or limited.
+
+7. TERMINATION
+
+This Licence terminates automatically if you breach its terms. Upon termination, you must stop using Wipekit and delete every copy in your possession. Sections 5, 6, and 9 continue to apply after termination.
+
+8. GOVERNING LAW
+
+This Licence is governed by the laws of Poland. If you are a consumer, nothing in this Licence deprives you of the protection provided by the mandatory laws of your country of residence.
+
+9. THIRD-PARTY COMPONENTS
+
+Wipekit includes open-source components that are distributed under their own licences, listed in THIRD_PARTY_NOTICES.txt. Those licences continue to apply to the relevant components and are not affected by this Licence.
+
+For questions about this Licence, please visit https://wipekit.net.
