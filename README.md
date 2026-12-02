@@ -1,114 +1,131 @@
-  <div align="center">
+<div align="center">
 
-  <img src="https://wipekit.net/wipekit.svg" width="64" height="64" 
-  alt="wipekit" />
+<img src="https://wipekit.net/wipekit.svg" width="72" height="72" alt="Wipekit logo" />
 
-  # WipeKit
+# Wipekit
 
-  **Self-hosted Rust dedicated server management panel**
+**A self-hosted web panel for Rust dedicated servers.**
 
-  [![Version](https://img.shields.io/badge/version-v0.1.0-blue?style=flat-square)](https://github.com/timhpuPl/WipeKit-Panel/releases)
-  [![Node](https://img.shields.io/badge/node-20+-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-  [![Platform](https://img.shields.io/badge/platform-Ubuntu%20%2F%20Debian-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://ubuntu.com)
-  [![License](https://img.shields.io/badge/license-Proprietary-red?style=flat-square)](#license)
-  [![Early Access](https://img.shields.io/badge/status-Early%20Access-yellow?style=flat-square)]()
+[![Version](https://img.shields.io/badge/version-v0.1.1-c45b20?style=flat-square)](https://github.com/timhpuPl/WipeKit-Panel/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-3a3530?style=flat-square)](https://wipekit.net/docs/installation)
+[![Status](https://img.shields.io/badge/status-Early%20Access-d4a017?style=flat-square)](https://wipekit.net/docs/changelog)
+[![License](https://img.shields.io/badge/license-free%2C%20proprietary-5a5550?style=flat-square)](LICENSE)
 
-  [Documentation](https://wipekit.net/docs) ·
-  [Support](https://wipekit.net/support) ·
-  [Releases](https://github.com/timhpuPl/WipeKit-Panel/releases)
+[Website](https://wipekit.net) · [Documentation](https://wipekit.net/docs) · [Download](https://github.com/timhpuPl/WipeKit-Panel/releases/latest) · [Support](https://wipekit.net/support)
 
-  </div>
+<br />
 
-  ---
+<img src="https://wipekit.net/screens/dashboard.webp" alt="Wipekit dashboard with CPU, memory, the live console and the player list" width="100%" />
 
-  
-  ## Overview
+</div>
 
-  WipeKit is a self-hosted web panel for managing Rust dedicated servers. It
-  runs entirely on your own machine - no cloud, no subscriptions, no tracking.
+<br />
 
-  Connect to your server via RCON and get a modern browser-based interface for
-  controlling, monitoring, and automating everything.
+Wipekit runs on the same machine as your Rust server, and you manage the server from your browser. It is free and sends no analytics or telemetry.
 
-  ## Features
+## What it does
 
-  - **Dashboard** - live server status, CPU, memory, uptime, and RCON console
-  - **Server Control** - start, stop, restart, update via SteamCMD
-  - **Player Management** - track playtime, VAC/game bans, kick/ban/mute
-  - **Scheduler** - cron-based jobs for wipes, restarts, broadcasts, and custom
-  commands
-  - **Wipe Tool** - map wipe and full wipe with configurable seed and world size
-  - **File Manager** - browse, edit, and delete server files without SSH
-  - **Addons** - install and auto-update Oxide or Carbon from GitHub releases
-  - **Plugin Manager** - view and remove Oxide/Carbon plugins
-  - **Discord Integration** - webhook notifications and bot chat bridge
-  - **Multi-admin** - role-based permissions per tab and action
-  - **Setup Wizard** - guided first-run setup with SteamCMD installer
+- The console shows server output as it happens, and while you type it suggests matching commands and the arguments they take.
+- For every player who joins you see playtime, Steam bans, previous names and admin notes. Suspects can go on a watch list.
+- The scheduler runs wipes, restarts, broadcasts and commands, including every other week or on the first Thursday of the month.
+- A wipe can be a map wipe or a full wipe with a new seed, or a switch to a custom map.
+- Rust updates before every start, and the panel waits for Oxide or Carbon to catch up so plugins keep working.
+- You can install Oxide or Carbon from the panel and edit plugin configs there.
+- Server files can be edited, uploaded and downloaded without SSH or FTP.
+- Admins are added by SteamID, and you choose which pages and actions each of them gets.
+- Discord notifications and a status bot are built in.
 
-  ## Requirements
+## Screenshots
 
-  - Ubuntu 20.04+ or Debian 11+ (x86_64)
-  - Node.js 20+
-  - `sudo` access (for system dependencies and systemd)
+<table>
+  <tr>
+    <td width="50%"><img src="https://wipekit.net/screens/console.webp" alt="Console page with live output and command suggestions" /></td>
+    <td width="50%"><img src="https://wipekit.net/screens/players.webp" alt="Players page with playtime, bans and admin notes" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Console</sub></td>
+    <td align="center"><sub>Players</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://wipekit.net/screens/scheduler.webp" alt="Scheduler page with wipe and restart jobs" /></td>
+    <td width="50%"><img src="https://wipekit.net/screens/addons.webp" alt="Addons page with Oxide and Carbon" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Scheduler</sub></td>
+    <td align="center"><sub>Oxide and Carbon</sub></td>
+  </tr>
+</table>
 
-  ## Installation
+## Install
 
-  Download the latest release from the 
-  [Releases](https://github.com/timhpuPl/WipeKit-Panel/releases) page and run 
-  the installer:
+You need 64-bit Ubuntu 20.04+ or Debian 11+, or 64-bit Windows. Wipekit is a single program, so there is no Node.js or other runtime to install.
 
-  ```bash
-  wget https://github.com/timhpuPl/WipeKit-Panel/releases/download/Early_Access/wipekit-v0.1.0.zip
-  unzip wipekit-v0.1.0.zip
-  cd wipekit-v0.1.0
-  ./install.sh
+### Linux
 
-  The installer will:
-  - Check and install all required system packages (curl, unzip, lsof, SteamCMD
-  libs)
-  - Install backend dependencies
-  - Create a default config
-  - Register wipekit as a systemd service that auto-starts on reboot
+```bash
+sudo apt install -y unzip
+wget https://github.com/timhpuPl/WipeKit-Panel/releases/download/v0.1.1/wipekit-v0.1.1-linux.zip
+unzip wipekit-v0.1.1-linux.zip && cd wipekit-v0.1.1
+./install.sh
+sudo systemctl start wipekit
+```
 
-  The panel will be available at http://YOUR_SERVER_IP:3000.
-  On first launch you will be taken through the setup wizard.
+The installer adds the packages the Rust server needs and registers Wipekit as a service that starts with the machine. Then open `http://YOUR_SERVER_IP:3000` and the setup wizard takes over.
 
-  Managing the service
+To reach the panel from outside your network, open port 3000. Players need the game port too, 28015 by default.
 
-  # Start / stop / restart
-  sudo systemctl start wipekit
-  sudo systemctl stop wipekit
-  sudo systemctl restart wipekit
+### Windows
 
-  # Check status
-  sudo systemctl status wipekit
+Download `wipekit-v0.1.1-windows.zip` from [Releases](https://github.com/timhpuPl/WipeKit-Panel/releases/latest), unzip it and double-click `Wipekit.exe`. A console window opens and shows the address to open in your browser.
 
-  # View live logs
-  journalctl -u wipekit -f
+The Windows version is for trying Wipekit out or for a server on your own PC. You start it by hand each time, and closing the console window also stops the Rust server, so press Stop in the panel first and wait for it to finish.
 
-  # Disable autostart on boot
-  sudo systemctl disable wipekit
+The full guide is in the [installation docs](https://wipekit.net/docs/installation).
 
-  Changelog
+## Running it on Linux
 
-  v0.1.0 - Early Access
+```bash
+sudo systemctl start wipekit      # start
+sudo systemctl stop wipekit       # stop
+sudo systemctl restart wipekit    # restart
+sudo systemctl status wipekit     # is it running?
+journalctl -u wipekit -f          # live logs
+```
 
-  - Initial release
-  - Dashboard with metrics, live RCON console, player list, and server info
-  - Server control: start / stop / force-stop / graceful stop / restart / update
-  - Player tracking with Steam ban data
-  - Cron scheduler with countdown announcements
-  - Wipe tool with seed and world size configuration
-  - File manager with text editor
-  - Oxide and Carbon addon management with auto-update on server stop
-  - Plugin manager for Oxide/Carbon plugins
-  - Discord webhook notifications and bot chat bridge
-  - Multi-admin support with per-role permission system
-  - Setup wizard with SteamCMD installer
-  - systemd service auto-registration on install
+To update, unpack the new version and copy your `config` and `data` folders into it. [Upgrading](https://wipekit.net/docs/upgrading) has the details.
 
-  License
+## Keeping the panel safe
 
-  WipeKit is free to use. The software is distributed in compiled form.
-  Redistribution, reverse engineering, or resale is not permitted.
-  All rights reserved © 2026 timhpu.
+The panel serves plain HTTP. If it is reachable from the internet, put it behind a reverse proxy with a certificate. With Caddy:
+
+```
+panel.yourdomain.com {
+    reverse_proxy 127.0.0.1:3000
+}
+```
+
+Then set `panel.host` in the config to `127.0.0.1`, so port 3000 is not reachable directly. On a home network, a firewall rule that allows port 3000 only from your own address is enough.
+
+## Changelog
+
+Release notes are on [wipekit.net](https://wipekit.net/docs/changelog) and on the [Releases](https://github.com/timhpuPl/WipeKit-Panel/releases) page.
+
+## License
+
+Wipekit is free, but it is not open source. The full terms are in [LICENSE](LICENSE), and every download comes with a copy as `LICENSE.txt`.
+
+You may:
+- run it on machines you own or control, for any number of Rust servers you run, commercial ones included
+- let your admins, moderators and players use the panel through the browser
+- keep backup copies and edit its configuration files
+
+You may not:
+- share, sell or publish Wipekit, changed or not
+- offer it to other people as a hosted service without a written agreement, for example in a game server hosting plan, preinstalled on rented servers or as a one-click install
+- reverse engineer it, or get around the licence checks
+- remove its name or present it as your own work
+- use the Wipekit name to advertise a product or service, apart from saying your server runs on Wipekit
+
+Each version comes with its own licence, and a later version can have different terms. The same summary is on the [License page](https://wipekit.net/docs/license).
+
+All rights reserved © 2026 timhpu. Wipekit is not affiliated with Facepunch Studios or Valve.
