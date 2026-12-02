@@ -18,7 +18,10 @@
 <img src="https://wipekit.net/screens/dashboard.webp" alt="Wipekit dashboard with CPU, memory, the live console and the player list" width="100%" />
 
 </div>
-
+<div align="center">
+<h1>Status: In development 🟡</h1>
+<p>Pre beta - in testing phase. (^_^)</p>
+</div>
 <br />
 
 Wipekit runs on the same machine as your Rust server, and you manage the server from your browser. It is free and sends no analytics or telemetry.
